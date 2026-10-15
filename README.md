@@ -9,7 +9,7 @@ index.html        Home
 about.html         About Us
 services.html      EPCIC and technical services listed in the company profile
 projects.html      Project references documented in the company profile
-events.html        Public company updates
+events.html        Events and exhibitions
 partners.html      Partners + clients
 contact.html       Contact form (working) + office details + map
 css/styles.css     All styling, animations, design tokens
@@ -73,9 +73,9 @@ files/             Company profile presentation and letterhead
 - The homepage labels experience and project totals as figures from the
   supplied profile; verify these remain current before presenting them as
   current totals.
-- `events.html` is presented as company updates because the public company
-  posts are verifiable, while the supplied profile does not document the
-  previously listed trade-show entries.
+- `events.html` lists the Korea Biz-Trade Show and ENLIT events.
+- Partner logos on `partners.html` are sourced from the partners' official
+  websites and stored locally under `/images/partners/`.
 - Search metadata and structured descriptions reflect profile-listed
   capabilities and references rather than unverified service specifications.
 
