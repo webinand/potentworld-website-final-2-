@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/potentwo/public_html/
+    - /bin/cp -f about.html contact.html events.html index.html partners.html projects.html services.html robots.txt sitemap.xml .htaccess "$DEPLOYPATH"
+    - /bin/cp -R css js images files "$DEPLOYPATH"
