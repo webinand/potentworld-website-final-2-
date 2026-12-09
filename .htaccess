@@ -10,7 +10,8 @@ Redirect 301 /index.php /
 
 # Force HTTPS
 RewriteEngine On
-RewriteCond %{HTTPS} off
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
 # Basic browser caching for static assets
